@@ -1,0 +1,304 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Basic Income Pilot</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+
+:root{color-scheme:light;--bg:#fff8ec;--ink:#1f1b2d;--mut:#5a5468;--pink:#ffd3df;--butter:#fff0a0;--mint:#c6f0d8;--lilac:#ddd2ff;--sky:#cfe6ff;--red:#ef3b24;--tape:rgba(255,236,150,.85)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);background-image:radial-gradient(#f0e6d2 1.2px,transparent 1.3px);background-size:22px 22px;color:var(--ink);font:17px/1.6 "DM Sans",Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1160px;margin:0 auto}
+h1,h2,h3{font-family:"Archivo Black",Arial Black,sans-serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;margin:0}
+p{margin:0 0 14px}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.meta span{background:#fff;border:2px solid var(--ink);padding:3px 12px;font:700 14px "DM Sans",Arial,sans-serif;border-radius:20px}
+.ransom{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(3px,.6vw,6px);margin:22px 0 6px}
+.ransom span{font:400 clamp(24px,7vw,76px)/1 "Archivo Black",sans-serif;padding:.08em .16em;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.ransom .gap{border:0;box-shadow:none;width:.3em;padding:0}
+.sub{text-align:center;font:700 clamp(22px,3vw,30px) Caveat,cursive;color:var(--mut)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ink);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:6}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+nav a{flex:none;text-decoration:none;color:var(--ink);font:700 14px "DM Sans",Arial,sans-serif;padding:4px 11px;border-radius:14px}
+nav a:nth-child(5n+1){background:var(--pink)}nav a:nth-child(5n+2){background:var(--butter)}nav a:nth-child(5n+3){background:var(--mint)}nav a:nth-child(5n+4){background:var(--lilac)}nav a:nth-child(5n+5){background:var(--sky)}
+.scrap{position:relative;background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:clamp(18px,3vw,30px)}
+.scrap::before,.scrap.t2::after{content:"";position:absolute;top:-14px;left:28px;width:96px;height:26px;background:var(--tape);transform:rotate(-4deg);border-left:2px dashed rgba(0,0,0,.08);border-right:2px dashed rgba(0,0,0,.08)}
+.scrap.t2::after{left:auto;right:28px;transform:rotate(5deg)}
+.pink{background:var(--pink)}.butter{background:var(--butter)}.mint{background:var(--mint)}.lilac{background:var(--lilac)}.sky{background:var(--sky)}
+.tl-l,.tl-r{transform:none}
+.hed{font-size:clamp(30px,4.6vw,52px);max-width:20ch;margin-bottom:14px}
+.hed mark{background:linear-gradient(transparent 55%,var(--butter) 55%);color:inherit}
+.dek{font-size:18px;color:var(--mut);max-width:60ch}
+.lead{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(22px,4vw,44px);align-items:start;margin-top:8px}
+.row{margin-bottom:18px}
+.lab{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.lab b{font:400 17px "Archivo Black",sans-serif}
+.lab span{font:700 22px/1 Caveat,cursive;color:var(--mut)}
+.bar{height:56px;border:2px solid var(--ink);position:relative;background:#fff;display:grid;grid-template-columns:repeat(3,1fr)}
+.bar>i{border-right:2px dashed #d8cfbd}.bar>i:last-of-type{border:0}
+.fill{position:absolute;inset:0 auto 0 0;width:100%;background:repeating-linear-gradient(45deg,var(--mint) 0 12px,#b3e8cb 12px 24px)}
+.fill.got{width:58%;background:repeating-linear-gradient(45deg,var(--pink) 0 12px,#ffbccd 12px 24px);border-right:3px solid var(--ink)}
+.ticks{display:grid;grid-template-columns:repeat(3,1fr);font:700 14px "DM Sans",sans-serif;color:var(--mut);margin-top:4px}
+.stamp{position:absolute;left:calc(58% + 10px);top:50%;transform:translateY(-50%) rotate(-7deg);white-space:nowrap;border:3px solid var(--red);color:var(--red);font:400 clamp(15px,2.2vw,24px) "Archivo Black",sans-serif;letter-spacing:.06em;padding:2px 10px;border-radius:4px;background:rgba(255,255,255,.7)}
+.cap{font-size:15px;color:var(--mut);margin:6px 0 0}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stk{border:2px solid var(--ink);border-radius:50%;aspect-ratio:1;display:grid;place-content:center;text-align:center;padding:14px;box-shadow:3px 3px 0 var(--ink)}
+.stk:nth-child(odd){transform:rotate(-3deg)}.stk:nth-child(even){transform:rotate(3deg)}
+.stk b{font:400 clamp(24px,3vw,34px)/1 "Archivo Black",sans-serif}
+.stk span{font-size:14px;line-height:1.3;margin-top:6px}
+.stk.r b{color:var(--red)}
+.sec{margin-top:8px}
+.kick{display:inline-block;font:700 24px/1 Caveat,cursive;background:var(--ink);color:#fff;padding:4px 12px 6px;transform:rotate(-2deg);margin-bottom:10px}
+.sec h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:18px}
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:start}
+.note{background:var(--butter);border:2px solid var(--ink);padding:16px 18px;box-shadow:3px 3px 0 var(--ink)}
+.note h3{font-size:20px;margin-bottom:8px}
+.note ul{margin:0;padding-left:18px}.note li{margin-bottom:6px}
+.assume{display:grid;gap:12px}
+.as{background:#fff;border:2px solid var(--ink);padding:12px 14px;position:relative}
+.as b{font-weight:700}
+.as em{position:absolute;right:10px;top:8px;font:400 13px "Archivo Black",sans-serif;color:var(--red);border:2px solid var(--red);padding:0 7px;transform:rotate(-6deg);font-style:normal}
+.as p{margin:4px 0 0;padding-right:78px;font-size:16px}
+.tlgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(20px,4vw,44px)}
+.tl{list-style:none;margin:0;padding:0;border-left:3px dashed var(--ink);margin-left:10px}
+.tl li{position:relative;padding:0 0 18px 26px}
+.tl li::before{content:"";position:absolute;left:-12px;top:4px;width:18px;height:18px;border-radius:50%;background:var(--mint);border:2px solid var(--ink)}
+.tl li:nth-child(even)::before{background:var(--lilac)}
+.tl li.cut::before{background:var(--red)}
+.tl time{display:block;font:700 22px/1.1 Caveat,cursive}
+.tl li.cut time{color:var(--red)}
+.tl li b{font-weight:700}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 18px}
+.chain button{font:700 15px "DM Sans",sans-serif;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:22px;padding:9px 16px;min-height:44px;cursor:pointer;box-shadow:2px 2px 0 var(--ink)}
+.chain button:hover{background:var(--butter)}
+.chain button[aria-selected=true]{background:var(--ink);color:#fff}
+.chain i{font:700 26px Caveat,cursive;font-style:normal;color:var(--red)}
+.panel h3{font-size:clamp(20px,2.4vw,26px);margin-bottom:14px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ctrl{font:700 22px Caveat,cursive;color:var(--red);white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.steps div{background:#fff;border:2px solid var(--ink);padding:14px 16px;font-size:16px}
+.steps div:last-child{background:var(--butter)}
+.steps b{display:block;font:700 22px/1.1 Caveat,cursive;color:var(--red);margin-bottom:4px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{font:700 15px "DM Sans",sans-serif;border:2px solid var(--ink);border-bottom:0;border-radius:10px 10px 0 0;color:var(--ink);padding:10px 16px;min-height:44px;cursor:pointer}
+.tabs button:nth-child(1){background:var(--sky)}.tabs button:nth-child(2){background:var(--lilac)}.tabs button:nth-child(3){background:var(--pink)}
+.tabs button[aria-selected=true]{transform:translateY(2px);text-decoration:underline 3px;text-underline-offset:4px}
+.pov{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(18px,3vw,36px);border:2px solid var(--ink);padding:clamp(16px,3vw,26px);box-shadow:5px 5px 0 var(--ink)}
+.pull{font:400 clamp(20px,2.4vw,27px)/1.3 "Archivo Black",sans-serif}
+.pull small{display:block;font:700 22px/1.2 Caveat,cursive;color:var(--mut);margin-top:10px}
+.jour{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.jour h3{font-size:22px;margin-bottom:12px}
+.q{background:#fff;border:2px solid var(--ink);padding:14px 16px;font-size:18px;font-style:italic;margin:0 0 14px;position:relative}
+.q cite{display:block;font:700 20px/1.2 Caveat,cursive;color:var(--mut);margin-top:6px;font-style:normal}
+.hb{margin:10px 0}
+.hb .l{display:flex;justify-content:space-between;gap:10px;font-weight:700;font-size:15px}
+.hb .l span:last-child{white-space:nowrap}
+.hb .t{height:16px;background:#fff;border:2px solid var(--ink);border-radius:10px;overflow:hidden}
+.hb .t i{display:block;height:100%;background:var(--mint);border-right:2px solid var(--ink)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:16px;background:#fff;border:2px solid var(--ink)}
+th{font:400 14px "Archivo Black",sans-serif;text-align:left;background:var(--lilac);border-bottom:2px solid var(--ink);padding:9px}
+td{border-bottom:1px dashed #b9b0a0;padding:10px 9px;vertical-align:top}
+td:first-child{font-weight:700}
+td:last-child{color:#b3200f;font-weight:500}
+.lessons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ls{border:2px solid var(--ink);padding:16px;box-shadow:3px 3px 0 var(--ink)}
+.ls:nth-child(1){background:var(--pink)}.ls:nth-child(2){background:var(--sky)}.ls:nth-child(3){background:var(--mint)}.ls:nth-child(4){background:var(--lilac)}
+.ls h3{font-size:19px;margin-bottom:6px}
+.ls dl{margin:0;font-size:15px}.ls dt{font:700 20px/1.1 Caveat,cursive;margin-top:8px}.ls dd{margin:2px 0 0}
+.refs p{padding-left:28px;text-indent:-28px;font-size:15px;overflow-wrap:anywhere}
+footer{text-align:center;font:700 24px Caveat,cursive;color:var(--mut)}
+@media(max-width:860px){.lead,.cols,.pov,.tlgrid{grid-template-columns:1fr}.figs{grid-template-columns:repeat(4,1fr);gap:10px}.stk{padding:8px}.stk span{font-size:13px}}
+@media(max-width:620px){.figs{grid-template-columns:1fr 1fr;gap:14px;padding:0 6%}.steps,.jour,.lessons{grid-template-columns:1fr}.chain i{display:none}.tl-l,.tl-r,.note,.q:nth-of-type(odd),.q:nth-of-type(even){transform:none}.bar{height:46px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px dashed #b9b0a0}.stack td{border:0;padding:3px 9px}.stack td::before{content:attr(data-l);display:block;font:700 18px Caveat,cursive;color:var(--mut)}}
+</style>
+</head><body>
+
+<header class="band" style="padding-bottom:18px"><div class="wrap">
+  <div class="meta"><span>Adesuwa Azenabor</span><span>CCT333 Social Innovation</span><span>Case Study 2 </span></div>
+  <div class="ransom" aria-label="Cut Short"><span class="pink">C</span><span class="butter">U</span><span class="mint">T</span><span class="gap"></span><span class="lilac">S</span><span class="sky">H</span><span class="pink">O</span><span class="butter">R</span><span class="mint">T</span></div>
+  <p class="sub">A case study about the Ontario Basic Income Pilot</p>
+</div></header>
+<nav aria-label="Sections"><div class="wrap"><a href="#problem">The problem</a><a href="#idea">The idea</a><a href="#timeline">Timeline</a><a href="#why">Why it failed</a><a href="#views">Three views</a><a href="#evidence">Evidence</a><a href="#lessons">Lessons</a><a href="#refs">Sources</a></div></nav>
+
+<section class="band"><div class="wrap">
+  <div class="lead">
+    <div class="scrap t2">
+      <h1 class="hed">Ontario promised three years of basic income. <mark>It lasted less than two.</mark></h1>
+      <p class="dek">In 2017, about 4,000 people on low incomes started getting a monthly payment with no strings attached. A year later, a new government cancelled it before any results came in.</p>
+      <div class="row"><div class="lab"><b>What was planned</b><span>3 years</span></div><div class="bar"><div class="fill"></div><i></i><i></i><i></i></div><div class="ticks"><span>Year 1</span><span>Year 2</span><span>Year 3</span></div></div>
+      <div class="row"><div class="lab"><b>What was delivered</b><span>ended March 2019</span></div><div class="bar"><div class="fill got"></div><i></i><i></i><i></i><div class="stamp">CANCELLED</div></div><div class="ticks"><span>2017</span><span>2018</span><span>2019</span></div></div>
+      <p class="cap">Sources: Government of Ontario (n.d.); Mason (2018).</p>
+    </div>
+    <div class="figs">
+      <div class="stk butter"><b>4,000</b><span>people took part</span></div>
+      <div class="stk sky"><b>$16,989</b><span>most a single person could get a year</span></div>
+      <div class="stk pink r"><b>150</b><span>sign ups from 37,000 letters</span></div>
+      <div class="stk mint r"><b>0</b><span>final evaluation reports</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band sec" id="problem"><div class="wrap"><div class="scrap pink">
+  <div class="kick">Part 1</div><h2>What problem was it trying to solve?</h2>
+  <div class="cols">
+    <p>The pilot aimed to help Ontarians living in poverty, including people with low paying jobs and people on social assistance. The usual support system had strict rules, and people often lost their benefits if they earned more from work. The pilot wanted to find out whether a basic income could improve people's health, housing, education and work, and whether it could work across all of Ontario (Government of Ontario, n.d.; Shum, 2017).</p>
+    <aside class="note">
+      <h3>Who could take part</h3>
+      <ul><li>People aged 18 to 64</li><li>Living in Hamilton, Brantford, Thunder Bay or Lindsay</li><li>Earning under $34,000 a year if single, or $48,000 as a couple</li></ul>
+    </aside>
+  </div>
+</div></div></section>
+
+<section class="band sec" id="idea"><div class="wrap"><div class="scrap sky t2">
+  <div class="kick">Part 2</div><h2>What was the idea?</h2>
+  <div class="cols">
+    <div>
+      <p>A basic income is a regular payment with no strict rules attached. Single people could get up to $16,989 a year and couples up to $24,027. For every dollar earned from work, participants only lost 50 cents, so working always paid off (Gollom, 2018).</p>
+      <p>Unlike Ontario's usual programs, it trusted people to decide how to use the money. It was also a three year research study, based on a discussion paper by former senator Hugh Segal, that would compare people who got the payment with people who did not (Shum, 2017).</p>
+    </div>
+    <div>
+      <h3 style="font-size:20px;margin-bottom:12px">What it assumed</h3>
+      <div class="assume">
+        <div class="as"><em>WRONG</em><b>People would be easy to sign up.</b></div>
+        <div class="as"><em>WRONG</em><b>It would run for all three years.</b></div>
+        <div class="as"><em>WRONG</em><b>Decisions would wait for results.</b></div>
+      </div>
+    </div>
+  </div>
+</div></div></section>
+
+<section class="band sec" id="timeline"><div class="wrap"><div class="scrap butter">
+  <div class="kick">The story</div><h2>From promise to cancellation</h2>
+  <div class="tlgrid"><ol class="tl" id="tl1"></ol><ol class="tl" id="tl2"></ol></div>
+</div></div></section>
+
+<section class="band sec" id="why"><div class="wrap"><div class="scrap mint t2">
+  <div class="kick">Part 3</div><h2>Why did it fail?</h2>
+  <p>Tap each factor to see the evidence, how it affected the project and the result.</p>
+  <div class="chain" role="tablist" id="chain"></div>
+  <div class="panel" id="panel" role="tabpanel"></div>
+  <div class="cols" style="margin-top:22px">
+    <p style="margin:0">Each factor made the next one worse. The weak research plan caused a slow start, so there were no early results. When the government changed, the pilot had no evidence and no protection, so it was easy to cancel. The real cause was assuming it would have time and stable support.</p>
+    <div class="note"><h3>What I cannot be sure of</h3><p style="margin:0">The new government may have ended it for political reasons no matter what the evidence showed.</p></div>
+  </div>
+</div></div></section>
+
+<section class="band sec" id="views"><div class="wrap">
+  <div class="kick">Three views</div><h2 style="font-size:clamp(26px,3.4vw,40px);margin-bottom:16px">Who saw it how?</h2>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="pov" id="pov" role="tabpanel"></div>
+</div></section>
+
+<section class="band sec" id="evidence"><div class="wrap"><div class="scrap t2">
+  <div class="kick">Part 4</div><h2>What shows it failed?</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Goal</th><th>Planned</th><th>What happened</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Goal">Length</td><td data-l="Planned">Three years of payments</td><td data-l="What happened">Stopped in March 2019</td></tr>
+      <tr><td data-l="Goal">Research</td><td data-l="Planned">Strong evidence for Ontario</td><td data-l="What happened">No final evaluation released (Mason, 2018)</td></tr>
+      <tr><td data-l="Goal">Participants</td><td data-l="Planned">Stable support</td><td data-l="What happened">Left stranded mid plan (Ferdosi et al., 2020)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cols" style="margin-top:24px">
+    <div>
+      <h3 style="font-size:20px;margin-bottom:6px">What it still achieved</h3>
+      <div id="bars"></div>
+      <p class="q" style="margin-top:16px">“I felt finally like I was a part of society and not isolated.”<cite>participant (Forani, 2019)</cite></p>
+      <p class="q">“Somehow Hamilton seemed scarier again.”<cite>participant after the cancellation (Ferdosi et al., 2020)</cite></p>
+    </div>
+    <aside class="note">
+      <h3>Gaps in the evidence</h3>
+      <ul>
+        <li>The surveys were voluntary, so happy participants may have been more likely to answer.</li>
+        <li>One survey was run by a group that supports basic income.</li>
+        <li>No independent evaluation was ever finished.</li>
+      </ul>
+    </aside>
+  </div>
+</div></div></section>
+
+<section class="band sec" id="lessons"><div class="wrap">
+  <div class="kick">Part 5</div><h2 style="font-size:clamp(26px,3.4vw,40px);margin-bottom:12px">What I would apply to my term project</h2>
+  <p>My term project is still developing, but I am interested in groups who feel disconnected from their community.</p>
+  <div class="lessons" id="les"></div>
+</div></section>
+
+<section class="band sec refs" id="refs"><div class="wrap"><div class="scrap">
+  <h2 style="font-size:28px;margin-bottom:14px">References</h2>
+  <p>Ferdosi, M., McDowell, T., Lewchuk, W., &amp; Ross, S. (2020). <i>Southern Ontario's basic income experience</i>. McMaster University. https://labourstudies.mcmaster.ca/app/uploads/2024/06/southern-ontarios-basic-income-experience.pdf</p>
+  <p>Forani, J. (2019, March 4). 'Angel in disguise': Report details impact of Ontario's basic income pilot. <i>CTV News</i>. https://www.ctvnews.ca/canada/angel-in-disguise-report-details-impact-of-ontario-s-basic-income-pilot-1.4321205</p>
+  <p>Gollom, M. (2018). Ford government ditched basic income pilot project before any data landed, researcher says. <i>CBC News</i>. https://www.cbc.ca/news/canada/basic-income-pilot-project-ford-cancel-1.4771343</p>
+  <p>Government of Ontario. (n.d.). <i>Ontario Basic Income Pilot</i>. https://www.ontario.ca/basicincome</p>
+  <p>Mason, G. C. (2018). It was time to walk away from Ontario's flawed basic income project. <i>The Conversation</i>. https://theconversation.com/it-was-time-to-walk-away-from-ontarios-flawed-basic-income-project-101217</p>
+  <p style="margin:0">Shum, D. (2017, April 24). Ontario basic income pilot project to be tested in Hamilton, Lindsay, Thunder Bay. <i>Global News</i>. https://globalnews.ca/news/3399143/ontario-basic-income-pilot-project</p>
+</div></div></section>
+
+<footer class="band">Made by Adesuwa with Visual Studio Code & GitHub </footer>
+
+<script>
+{
+const T=[
+ ["April 2017","Announced","Premier Kathleen Wynne launches the pilot in Hamilton."],
+ ["September 2017","Slow start","37,000 letters bring in only about 150 sign ups."],
+ ["April 2018","Fully enrolled","About 4,000 people are now in the pilot."],
+ ["June 2018","New government","Doug Ford's party wins after saying it would keep the program.",1],
+ ["July 31, 2018","Cancelled","The pilot is ended before any research data came in.",1],
+ ["March 2019","Payments stop","Participants lose the support they had planned around.",1]
+];
+const li=t=>`<li class="${t[3]?'cut':''}"><time>${t[0]}</time><b>${t[1]}.</b> ${t[2]}</li>`;
+document.getElementById('tl1').innerHTML=T.slice(0,3).map(li).join('');
+document.getElementById('tl2').innerHTML=T.slice(3).map(li).join('');
+
+const F=[
+ {n:"Weak research plan",t:"The research plan did not work",c:"within its control",
+  e:"Privacy rules blocked access to tax and social assistance records, and a long legal letter confused people. 37,000 letters brought in only about 150 sign ups (Mason, 2018).",
+  h:"The team could not randomly pick participants, so a proper comparison group was never built.",
+  o:"A slow start and weak evidence."},
+ {n:"One government",t:"It depended on one government",c:"partly within its control",
+  e:"It launched a year before the 2018 election with no law protecting it. Ford's party promised to keep it, then cancelled it (Gollom, 2018).",
+  h:"Launching so close to an election was a choice. The election result was not.",
+  o:"One minister's decision ended the whole pilot."},
+ {n:"No early results",t:"There were no results to defend it",c:"within its control",
+  e:"The government said it was failing, but a researcher said no data had been received yet (Gollom, 2018).",
+  h:"Results were only planned for the end, so supporters had nothing to show.",
+  o:"It was called a failure without evidence either way."},
+ {n:"No exit plan",t:"Nothing protected participants",c:"within its control",
+  e:"People signed leases and went back to school expecting three years of support (Ferdosi et al., 2020).",
+  h:"With no plan for an early end, support stopped suddenly.",
+  o:"Real harm to the people it meant to help."}
+];
+const ch=document.getElementById('chain'),pn=document.getElementById('panel');
+ch.innerHTML=F.map((f,i)=>`${i?'<i>→</i>':''}<button role="tab" aria-selected="false">${f.n}</button>`).join('');
+const showF=i=>{const f=F[i];ch.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j==i));
+ pn.innerHTML=`<h3><span>${f.t}</span><span class="ctrl">${f.c}</span></h3><div class="steps"><div><b>Evidence</b>${f.e}</div><div><b>Effect</b>${f.h}</div><div><b>Result</b>${f.o}</div></div>`};
+ch.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>showF(i));showF(0);
+
+const V=[
+ {n:"Government",c:"var(--sky)",q:"It was failing to help people become “independent contributors to the economy.”",s:"ministry officials (Gollom, 2018)",
+  p:"The new government said the pilot was not working and too expensive, claiming a basic income across Ontario would cost $17 billion a year (Gollom, 2018)."},
+ {n:"Researchers",c:"var(--lilac)",q:"The pilot “needed to stop.”",s:"economist Gregory Mason (Mason, 2018)",
+  p:"Some researchers agreed it had design flaws and could not give clear answers. Others noted it was ended before any data arrived (Gollom, 2018)."},
+ {n:"Participants",c:"var(--pink)",q:"Many said they felt “hopeless” and “lost.”",s:"survey of 424 participants (Forani, 2019)",
+  p:"For participants, it was personal. Many said the payments helped their health and housing, and the cancellation took away plans they had made (Forani, 2019)."}
+];
+const tb=document.getElementById('tabs'),pv=document.getElementById('pov');
+tb.innerHTML=V.map(v=>`<button role="tab" aria-selected="false">${v.n}</button>`).join('');
+const showV=i=>{const v=V[i];tb.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j==i));pv.style.background=v.c;
+ pv.innerHTML=`<div class="pull">${v.q}<small>${v.s}</small></div><div><p style="margin:0">${v.p}</p></div>`};
+tb.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>showV(i));showV(2);
+
+const B=[["Less stress and anxiety",88,"88%","Forani, 2019"],["Better general health",79,"79%","Ferdosi et al., 2020"],["Kept working",76,"76%","Ferdosi et al., 2020"]];
+document.getElementById('bars').innerHTML=B.map(b=>`<div class="hb"><div class="l"><span>${b[0]} (${b[3]})</span><span>${b[2]}</span></div><div class="t"><i style="width:${b[1]}%"></i></div></div>`).join('');
+
+const L=[
+ {t:"Test sign up early",a:"Have a few people from my target group try joining first, and fix whatever gets in their way."},
+ {t:"Get feedback along the way",a:"Check in often with short surveys so I have results to share before the end."},
+ {t:"Plan for the ending",a:"Be honest about how long it lasts so no one is left worse off if it stops."}
+];
+document.getElementById('les').innerHTML=L.map(l=>`<div class="ls"><h3>${l.t}</h3><p style="margin:0;font-size:16px">${l.a}</p></div>`).join('');
+}
+</script>
+</body></html>
